@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harwat Sarpras | Dashboard Pemeliharaan</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <div class="logo-icon">H</div>
+                <span class="logo-text">HARWAT SARPRAS</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active">
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                        <span>Permintaan Rawat</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-boxes-stacked"></i>
+                        <span>Manajemen Aset</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-tools"></i>
+                        <span>Work Orders</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        <span>Laporan</span>
+                    </a>
+                </li>
+                <li class="nav-item" style="margin-top: 2rem;">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Pengaturan</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="animate-up">
+                <div class="welcome-text">
+                    <h1>Halo, Admin!</h1>
+                    <p>Pantau kondisi sarana dan prasarana Anda hari ini.</p>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Cari aset atau laporan...">
+                    </div>
+                    
+                    <div class="profile-btn">
+                        <img src="https://ui-avatars.com/api/?name=Admin+User&background=1e40af&color=fff" alt="Profile">
+                        <span>Admin Sarpras</span>
+                        <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem; margin-left: 5px;"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid animate-up" style="animation-delay: 0.1s;">
+                <div class="stat-card blue">
+                    <div class="stat-header">
+                        <div class="stat-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <i class="fa-solid fa-ellipsis-vertical" style="color: var(--gray-text);"></i>
+                    </div>
+                    <div class="stat-value">42</div>
+                    <div class="stat-label">Pemeliharaan Aktif</div>
+                </div>
+                
+                <div class="stat-card yellow">
+                    <div class="stat-header">
+                        <div class="stat-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <i class="fa-solid fa-ellipsis-vertical" style="color: var(--gray-text);"></i>
+                    </div>
+                    <div class="stat-value">12</div>
+                    <div class="stat-label">Jadwal Terlewat</div>
+                </div>
+                
+                <div class="stat-card dark">
+                    <div class="stat-header">
+                        <div class="stat-icon"><i class="fa-solid fa-box"></i></div>
+                        <i class="fa-solid fa-ellipsis-vertical" style="color: var(--gray-text);"></i>
+                    </div>
+                    <div class="stat-value">856</div>
+                    <div class="stat-label">Total Aset Terdata</div>
+                </div>
+                
+                <div class="stat-card blue">
+                    <div class="stat-header">
+                        <div class="stat-icon"><i class="fa-solid fa-check-double"></i></div>
+                        <i class="fa-solid fa-ellipsis-vertical" style="color: var(--gray-text);"></i>
+                    </div>
+                    <div class="stat-value">98%</div>
+                    <div class="stat-label">Tingkat Kelayakan</div>
+                </div>
+            </div>
+
+            <!-- Categories -->
+            <div class="section-title animate-up" style="animation-delay: 0.2s;">
+                <span>Kategori Utama</span>
+                <a href="#" style="color: var(--primary-blue); font-size: 0.9rem; text-decoration: none;">Lihat Semua <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="category-grid animate-up" style="animation-delay: 0.3s;">
+                <div class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-wind"></i></div>
+                    <div class="category-name">AC & Pendingin</div>
+                    <div class="category-count">18 Unit</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-laptop"></i></div>
+                    <div class="category-name">Laptop & PC</div>
+                    <div class="category-count">45 Unit</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-print"></i></div>
+                    <div class="category-name">Printer & Scan</div>
+                    <div class="category-count">12 Unit</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-building"></i></div>
+                    <div class="category-name">Gedung & Lab</div>
+                    <div class="category-count">9 Lokasi</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-fire-extinguisher"></i></div>
+                    <div class="category-name">APAR & Safety</div>
+                    <div class="category-count">24 Unit</div>
+                </div>
+            </div>
+
+            <!-- Recent Table -->
+            <div class="section-title animate-up" style="animation-delay: 0.4s;">
+                <span>Aktivitas Pemeliharaan Terbaru</span>
+            </div>
+
+            <div class="data-table-container animate-up" style="animation-delay: 0.5s;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID Aset</th>
+                            <th>Nama Barang</th>
+                            <th>Kategori</th>
+                            <th>Tgl Perawatan</th>
+                            <th>Status</th>
+                            <th>Teknisi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>AC-001</strong></td>
+                            <td>AC Sharp 1PK - R. Guru</td>
+                            <td>Elektronik</td>
+                            <td>28 Apr 2026</td>
+                            <td><span class="status-badge status-urgent">Urgent</span></td>
+                            <td>Budi Santoso</td>
+                        </tr>
+                        <tr>
+                            <td><strong>LAP-042</strong></td>
+                            <td>MacBook Air M2 - Kepsek</td>
+                            <td>IT Device</td>
+                            <td>27 Apr 2026</td>
+                            <td><span class="status-badge status-process">In Progress</span></td>
+                            <td>Andi Wijaya</td>
+                        </tr>
+                        <tr>
+                            <td><strong>PRN-012</strong></td>
+                            <td>Epson L3210 - Tata Usaha</td>
+                            <td>Office</td>
+                            <td>25 Apr 2026</td>
+                            <td><span class="status-badge status-done">Completed</span></td>
+                            <td>Siti Aminah</td>
+                        </tr>
+                        <tr>
+                            <td><strong>BLD-005</strong></td>
+                            <td>Perbaikan Pintu - Lab Komp</td>
+                            <td>Bangunan</td>
+                            <td>24 Apr 2026</td>
+                            <td><span class="status-badge status-done">Completed</span></td>
+                            <td>Agus Salim</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
